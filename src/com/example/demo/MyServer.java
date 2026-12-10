@@ -23,8 +23,8 @@ public class MyServer {
             String response = """
                 <html>
                 <body>
-                    <h1>Hello, Gopal! 🚀</h1>
-                    <h2>My First Docker Website</h2>
+                    <h1>Hello, Gopal Pawar here! 🚀</h1>
+                    <h2>I am Happy to share that, that's My First Docker Website</h2>
                     <p>Java application is running!</p>
                 </body>
                 </html>
